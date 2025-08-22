@@ -1,43 +1,18 @@
-{
- "cells": [
-  {
-   "cell_type": "code",
-   "execution_count": 1,
-   "id": "e0dbb35b",
-   "metadata": {},
-   "outputs": [
-    {
-     "ename": "SyntaxError",
-     "evalue": "invalid syntax (1501953759.py, line 3)",
-     "output_type": "error",
-     "traceback": [
-      "  \u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[1]\u001b[39m\u001b[32m, line 3\u001b[39m\n\u001b[31m    \u001b[39m\u001b[31mThis project applies machine learning models to predict whether a customer will subscribe to a term deposit based on their demographic and behavioral attributes. The dataset used is the **Bank Marketing dataset** from the UCI Machine Learning Repository.\u001b[39m\n         ^\n\u001b[31mSyntaxError\u001b[39m\u001b[31m:\u001b[39m invalid syntax\n"
-     ]
-    }
-   ],
-   "source": [
-    "# 💼 Bank Marketing Machine Learning Project\n",
     "\n",
-    "This project applies machine learning models to predict whether a customer will subscribe to a term deposit based on their demographic and behavioral attributes. The dataset used is the **Bank Marketing dataset** from the UCI Machine Learning Repository.\n",
-    "\n",
-    "---\n",
-    "\n",
-    "## 📂 Dataset\n",
-    "\n",
-    "- **Source:** [UCI Machine Learning Repository - Bank Marketing](https://archive.ics.uci.edu/ml/datasets/bank+marketing)\n",
-    "- **File:** `bank.csv`\n",
-    "- **Separator:** `;` (semicolon)\n",
-    "\n",
-    "### 🎯 Target Variable\n",
-    "- `y`: Whether the client subscribed to a term deposit (`yes` or `no`)\n",
-    "\n",
-    "---\n",
-    "\n",
-    "## 🔍 Features\n",
-    "\n",
-    "The dataset includes the following types of features:\n",
-    "\n",
-    "- **Demographic:** age, job, marital status, education, etc.\n",
+📌 Conclusion
+
+This project demonstrates how to perform data cleaning, EDA, and visualization on a real-world dataset.
+The insights gained can help build predictive models (like Logistic Regression, Decision Trees, etc.) in further tasks.
+
+
+---
+
+✨ Acknowledgement
+
+Dataset Source: Kaggle - Titanic Dataset
+Internship: SkillCraft Technology
+
+---    "- **Demographic:** age, job, marital status, education, etc.\n",
     "- **Behavioral:** default history, housing loan, personal loan, etc.\n",
     "- **Campaign-related:** number of contacts, previous outcomes, etc.\n",
     "- **Economic indicators:** employment variation rate, consumer confidence index, etc.\n",
